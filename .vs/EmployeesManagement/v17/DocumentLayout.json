@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\EmployeesManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\employees\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\employees\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\employees\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\employees\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\views\\employees\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\models\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\models\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|c:\\employeesmanagement\\employeesmanagement\\data\\migrations\\20260330135709_employeesdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9D5FC152-48BF-4490-9173-AA90BC233CFA}|EmployeesManagement\\EmployeesManagement.csproj|solutionrelative:employeesmanagement\\data\\migrations\\20260330135709_employeesdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 14,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T15:10:37.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Index.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Employees\\Index.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Index.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Employees\\Index.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T14:01:50.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Employees\\Edit.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Edit.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Employees\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T14:01:50.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Details.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Employees\\Details.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Details.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Employees\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T14:01:48.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Employees\\Delete.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Delete.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Employees\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T14:01:46.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Create.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Employees\\Create.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Employees\\Create.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Employees\\Create.cshtml",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T14:01:44.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "EmployeesManagement\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAADsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T14:01:03.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260330135709_EmployeesDetails.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Data\\Migrations\\20260330135709_EmployeesDetails.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Data\\Migrations\\20260330135709_EmployeesDetails.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Data\\Migrations\\20260330135709_EmployeesDetails.cs",
+              "RelativeToolTip": "EmployeesManagement\\Data\\Migrations\\20260330135709_EmployeesDetails.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:57:10.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "EmployeesManagement\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:54:48.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserActivity.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Models\\UserActivity.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Models\\UserActivity.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Models\\UserActivity.cs",
+              "RelativeToolTip": "EmployeesManagement\\Models\\UserActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:49:30.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Models\\Employee.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeesManagement\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:44:56.204Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Program.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Program.cs",
+              "RelativeToolTip": "EmployeesManagement\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:43:55.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeesManagement\\appsettings.json",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\appsettings.json",
+              "RelativeToolTip": "EmployeesManagement\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-30T13:41:19.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EmployeesManagement\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAPsAAAAAAAAAAAAAwAwBAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-30T13:36:26.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\EmployeesManagement\\EmployeesManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EmployeesManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\EmployeesManagement\\EmployeesManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EmployeesManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T13:34:59.762Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
